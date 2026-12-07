@@ -70,6 +70,7 @@ the u, v room coordinates below are unaffected.
 - `cost.js` — itemised from published Thai retail prices + the Thai appraisal foundation construction table, each sourced line links to `SRC`; unsourced lines are flagged "ประมาณการ". Owner wants the total LOW and every price traceable.
 - (old note) budget by necessity (`p` 1 must / 2 should / 3 deferrable), qty x low/high unit rate. Ballpark ranges on a deliberately LEAN spec (owner found the first estimate inflated), not quotations. Also fills the totals on the Solution page.
 - `style.css` — responsive: side panel on desktop, model on top + controls below at <= 900 px.
+- BUDGET TARGET (owner, Dec 2026): phase 1 must stay within 1.3 million baht. Budget is phased: 1 = single-storey steel-frame cafe (182 m2, foundations/columns sized for a future 2nd floor), 2 = office floor on the same frame, 3 = extras. Steel-frame rate 3,800-4,300/m2 is an assumption that needs real quotes.
 - Do not add revenue / payback numbers without real inputs from the owner.
 
 ## Good next steps
